@@ -1,0 +1,14 @@
+{
+  "name": "bot-precios-juegos",
+  "version": "1.0.0",
+  "description": "API de precios de recargas (COD, Free Fire, Roblox, Brawl Stars) con OpenAI y tasa en Bs.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "openai": "^4.0.0"
+  }
+}
